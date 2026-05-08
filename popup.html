@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>[ICE] Officer Mod Pack</title>
+    <style>
+        body {
+            width: 300px;
+            margin: 0;
+            padding: 16px;
+            background: #0a1208;
+            color: #9dff9d;
+            font-family: monospace;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            margin: 0 0 4px 0;
+            font-size: 14px;
+            color: #b7ffb7;
+            letter-spacing: 1px;
+        }
+
+        .divider {
+            opacity: 0.4;
+            margin: 4px 0 12px 0;
+            letter-spacing: 2px;
+        }
+
+        .section {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(120, 255, 120, 0.25);
+            border-radius: 8px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            color: #b7ffb7;
+            margin-bottom: 6px;
+        }
+
+        kbd {
+            display: inline-block;
+            padding: 1px 6px;
+            background: rgba(120, 255, 120, 0.15);
+            border: 1px solid rgba(120, 255, 120, 0.4);
+            border-radius: 3px;
+            color: #ffffff;
+            font-family: monospace;
+            min-width: 14px;
+            text-align: center;
+        }
+
+        .hotkey-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 4px 0;
+        }
+
+        .footer {
+            text-align: center;
+            opacity: 0.5;
+            font-size: 10px;
+            margin-top: 10px;
+        }
+
+        a {
+            color: #9dff9d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>[ICE] OFFICER CLIENT</h1>
+    <div class="divider">==============================</div>
+
+    <div class="section">
+        <div class="section-title">📡 Status</div>
+        <div>Active on <a href="https://game.play-cs.com" target="_blank">game.play-cs.com</a></div>
+        <div style="opacity:0.7;margin-top:4px;">Open the game and press <kbd>;</kbd> to access the menu.</div>
+    </div>
+
+    <div class="section" style="border-color: rgba(212, 175, 55, 0.4); background: rgba(40, 30, 0, 0.35);">
+        <div class="section-title" style="color: #f0c850;">⚙ Required Setup</div>
+        <div style="margin-bottom:6px;">
+            On the <a href="https://play-cs.com/en/settings" target="_blank" style="color:#f0c850;">game settings page</a>, set:
+        </div>
+        <ul style="margin:4px 0 4px 16px; padding:0; line-height:1.7;">
+            <li>Crosshair size: <b>Small</b></li>
+            <li>Crosshair color: <b>Black</b></li>
+            <li>Translucent crosshair: <b>ON</b></li>
+            <li>Dynamic crosshair: <b>OFF</b></li>
+        </ul>
+        <div style="opacity:0.7; margin-top:6px; font-size:11px;">
+            This hides the game's built-in crosshair so the custom one shows cleanly.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">⌨ Hotkeys</div>
+        <div class="hotkey-row"><span>Master Menu</span><kbd>;</kbd></div>
+        <div class="hotkey-row"><span>Night Vision</span><kbd>N</kbd></div>
+        <div class="hotkey-row"><span>Prev Station</span><kbd>,</kbd></div>
+        <div class="hotkey-row"><span>Next Station</span><kbd>.</kbd></div>
+        <div class="hotkey-row"><span>Play / Pause</span><kbd>/</kbd></div>
+        <div class="hotkey-row"><span>Show / Hide Radio</span><kbd>=</kbd></div>
+    </div>
+
+    <div class="footer">v1.2 — by NinJew</div>
+</body>
+</html>

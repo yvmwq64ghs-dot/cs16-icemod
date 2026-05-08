@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "[ICE] Officer Mod Pack for PLAY-CS",
+  "version": "1.2",
+  "description": "Clean HUD, custom crosshairs, night vision, radio, and bodycam mode for PLAY-CS. Press ; in-game to open the menu.",
+  "author": "NinJew",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "[ICE] Officer Mod Pack",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://game.play-cs.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": ["https://game.play-cs.com/*"]
+}
